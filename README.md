@@ -2,6 +2,8 @@ This repository was created to present my script in the Data Scientist Certifica
 
 Check the online report: [link](https://psyyang.github.io/DataCamp_Certification_Recipe_Traffic/report.html)
 
+![My Certification](docs/Certificate.jpg)
+
 The rules for the certification are shown below.
 
 >We tested the candidate's skills rigorously through:
@@ -12,7 +14,7 @@ The rules for the certification are shown below.
 >
 >Practical exam submission
 >
->The final stage of the certification required the individual to complete a practical exam. This stage of the certification is graded manually and stringently by our data scientist >experts.
+>The final stage of the certification required the individual to complete a practical exam. This stage of the certification is graded manually and stringently by our data scientist experts.
 >
 >The practical exam is split into two parts:
 >

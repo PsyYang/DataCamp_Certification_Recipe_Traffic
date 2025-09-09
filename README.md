@@ -1,5 +1,7 @@
 This repository was created to present my script in the Data Scientist Certification on [DataCamp](https://app.datacamp.com/).  
 
+Check the online report: [link](https://psyyang.github.io/DataCamp_Certification_Recipe_Traffic/report.html)
+
 The rules for the certification are shown below.
 
 >We tested the candidate's skills rigorously through:
